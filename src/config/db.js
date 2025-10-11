@@ -20,11 +20,8 @@ async function getConnection(){
     }
 }
 
-<<<<<<< HEAD
 
 
-=======
->>>>>>> 7af518100fa3853b69cdb066c76051eec02405d7
 // (async()=>{
 //     try {
 //     const pool = await getConnection();

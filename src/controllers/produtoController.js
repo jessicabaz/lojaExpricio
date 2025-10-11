@@ -19,7 +19,6 @@ const produtoController = {
             console.error('Erro ao listar produtos:', error);
             res.status(500).json({error: 'Erro ao buscar produtos'}); // Retornar erro 500 em caso de falha
         } 
-<<<<<<< HEAD
     },
 
     /*
@@ -49,8 +48,6 @@ const produtoController = {
             console.error('Erro ao cadastrar produto:', error);
             res.status(500).json({error: 'Erro ao cadastrar produto.'});
         }
-=======
->>>>>>> 7af518100fa3853b69cdb066c76051eec02405d7
     }
 };
 
