@@ -25,6 +25,11 @@ const produtoController = {
     ------------------------
     CRIA UM NOVO PRODUTO
     POST / produtos
+    BODY:
+    {
+        "nomePorduto": "nome",
+        "precoProduto": 0.00
+    }
     ------------------------
     */
     criarProduto: async (req, res)=>{
