@@ -45,6 +45,6 @@ const clienteModel = {
             throw error;
         }
     }
-};
+}
 
 module.exports = { clienteModel };
