@@ -16,6 +16,7 @@ const produtoModel = {
             console.error("Erro ao buscar produtos:", error);
             throw error; // Propagar o erro para o chamador
         }
+<<<<<<< HEAD
     },
 
     inserirProduto: async (nomeProduto, precoProduto)=>{
@@ -33,6 +34,8 @@ const produtoModel = {
             console.error('Erro ao inserir produto:', error);
             throw error;
         }
+=======
+>>>>>>> 7af518100fa3853b69cdb066c76051eec02405d7
     }
 };
 
@@ -43,4 +46,8 @@ const produtoModel = {
 //     console.log(produtos);
 // })();
 
+<<<<<<< HEAD
 module.exports = { produtoModel };
+=======
+module.exports = {produtoModel};
+>>>>>>> 7af518100fa3853b69cdb066c76051eec02405d7
