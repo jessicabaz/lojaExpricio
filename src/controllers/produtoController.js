@@ -25,7 +25,7 @@ const produtoController = {
     ------------------------
     CRIA UM NOVO PRODUTO
     POST / produtos
-    BODY:
+    BODY
     {
         "nomePorduto": "nome",
         "precoProduto": 0.00
