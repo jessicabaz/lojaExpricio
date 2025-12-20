@@ -3,8 +3,8 @@ const sql = require('mssql');
 const CONFIG = {
     user: process.env.USER_DB,
     password: process.env.PASSWORD_DB,
-    server: process.env.LOCALHOST_DB,
-    database: process.env.LOJADB_DB,
+    server: process.env.SERVER_DB,
+    database: process.env.NOME_DB,
     options:{
         encrypt: true,
         trustServerCertificate: true // Ignora o erro de certificado autoassinado
@@ -22,13 +22,13 @@ async function getConnection(){
 
 
 
-// (async()=>{
-//     try {
-//     const pool = await getConnection();
-//     console.log("Conexão estabelecida com sucesso!");
-//     } catch(error){
-//         console.error("Erro ao estabeler conexão:", error);
+(async()=>{
+    try {
+    const pool = await getConnection();
+    console.log("Conexão estabelecida com sucesso!");
+    } catch(error){
+        console.error("Erro ao estabeler conexão:", error);
 
-// }})()
+}})()
 
 module.exports = {sql, getConnection};
