@@ -1,10 +1,10 @@
 const sql = require('mssql');
 
 const CONFIG = {
-    user: 'sa',
-    password: '123456789',
-    server: 'localhost',
-    database: 'LojaDB',
+    user: process.env.USER_DB,
+    password: process.env.PASSWORD_DB,
+    server: process.env.LOCALHOST_DB,
+    database: process.env.LOJADB_DB,
     options:{
         encrypt: true,
         trustServerCertificate: true // Ignora o erro de certificado autoassinado
