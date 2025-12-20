@@ -38,7 +38,7 @@ const clienteModel = {
                 .input('cpfCliente', sql.VarChar(14), cpfCliente)
                 .query(querySQL);
 
-            return res.status(201).json({'Cliente criado com sucesso!'});
+            return res.status(201).json({mensagam: 'Cliente criado com sucesso!'});
 
         } catch (error) {
             console.error('Erro ao criar cliente ou CPF:', error);
